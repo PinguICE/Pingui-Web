@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TITULO -->
+    <title>Pingui Web</title>
+
+    <!-- ICONO -->
+    <link rel="icon" type="image/png" href="Assets/Images/PortraitImage.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FUENTE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- EFECTOS -->
+    <div class="overlay" id="overlay"></div>
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <!-- LOGO -->
+        <div class="logo">
+
+            <img
+                src="Assets/Images/PortraitImage.png"
+                alt="Pingui Logo">
+
+            <span>Pingui Web</span>
+
+        </div>
+
+        <!-- BOTONES -->
+        <div class="nav-buttons">
+
+            <a href="index.html" class="nav-btn active">
+                <span>Inicio</span>
+            </a>
+
+            <a href="games.html" class="nav-btn">
+                <span>Juegos</span>
+            </a>
+
+            <a href="interfaz.html" class="nav-btn">
+                <span>Interfaz</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- TITULO -->
+    <header>
+
+        <h1 class="titulo">
+            ¡Mis redes :D!
+        </h1>
+
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- MENU -->
+        <section class="menu">
+
+            <!-- TIKTOK -->
+            <button
+                class="card"
+                onclick="openPopup('tiktok-popup')">
+
+                <div class="icon tiktok">
+
+                    <img
+                        src="Assets/Icons/TikTokIcon.png"
+                        alt="TikTok Icon">
+
+                </div>
+
+                <span class="card-title">
+                    TikTok
+                </span>
+
+                <span class="arrow">›</span>
+
+            </button>
+
+            <!-- YOUTUBE -->
+            <button
+                class="card"
+                onclick="openPopup('youtube-popup')">
+
+                <div class="icon youtube">
+
+                    <img
+                        src="Assets/Icons/YouTubeIcon.png"
+                        alt="YouTube Icon">
+
+                </div>
+
+                <span class="card-title">
+                    YouTube
+                </span>
+
+                <span class="arrow">›</span>
+
+            </button>
+
+            <!-- DISCORD -->
+            <button
+                class="card"
+                onclick="openPopup('discord-popup')">
+
+                <div class="icon discord">
+
+                    <img
+                        src="Assets/Icons/DiscordIcon.png"
+                        alt="Discord Icon">
+
+                </div>
+
+                <span class="card-title">
+                    Discord
+                </span>
+
+                <span class="arrow">›</span>
+
+            </button>
+
+            <!-- ROBLOX -->
+            <a
+                href="https://www.roblox.com/users/789052594/profile"
+                target="_blank"
+                class="card">
+
+                <div class="icon roblox">
+
+                    <img
+                        src="Assets/Icons/RobloxIcon.png"
+                        alt="Roblox Icon">
+
+                </div>
+
+                <span class="card-title">
+                    Roblox
+                </span>
+
+                <span class="arrow">›</span>
+
+            </a>
+
+            <!-- JUEGOS -->
+            <a
+                href="games.html"
+                class="card">
+
+                <div class="icon game">
+
+                    <img
+                        src="Assets/Icons/JuegosIcon.png"
+                        alt="Juegos Icon">
+
+                </div>
+
+                <span class="card-title">
+                    Juegos
+                </span>
+
+                <span class="arrow">›</span>
+
+            </a>
+
+        </section>
+
+        <!-- IMAGEN PRINCIPAL -->
+        <section class="main-image">
+
+            <img
+                src="Assets/Images/MainImage.jpg"
+                alt="Main Image">
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        @ipinguice ©
+
+    </footer>
+
+    <!-- POPUP TIKTOK -->
+<div class="popup" id="tiktok-popup">
+
+    <div class="popup-header">
+
+        <div class="line"></div>
+
+        <div class="popup-title">
+
+            <img
+                src="Assets/Icons/TikTokIcon.png"
+                alt="TikTok">
+
+            <h2>TikTok</h2>
+
+        </div>
+
+        <div class="line"></div>
+
+        <button onclick="closePopup()">
+            ✕
+        </button>
+
+    </div>
+
+    <div class="accounts">
+
+        <div class="account-card">
+
+            <img
+                src="Assets/Icons/PinguExtraIcon.jpg"
+                alt="Pingui Plus">
+
+            <h3>Pingui Plus+</h3>
+
+            <p>@ipinguiceplus</p>
+
+            <a
+                href="https://www.tiktok.com/@ipinguiceplus"
+                target="_blank"
+                class="tiktok-btn">
+
+                Ir a TikTok
+
+            </a>
+
+        </div>
+
+        <div class="account-card principal">
+
+            <img
+                src="Assets/Icons/PinguIcon.jpg"
+                alt="Pingui">
+
+            <h3>Pingui</h3>
+
+            <p>@ipinguice</p>
+
+            <a
+                href="https://www.tiktok.com/@ipinguice"
+                target="_blank"
+                class="tiktok-btn">
+
+                Ir a TikTok
+
+            </a>
+
+        </div>
+
+        <div class="account-card">
+
+            <img
+                src="Assets/Icons/PinguEnglishIcon.jpg"
+                alt="Pingui English">
+
+            <h3>Pingui English</h3>
+
+            <p>@ipinguiceenglish</p>
+
+            <a
+                href="https://www.tiktok.com/@ipinguiceenglish"
+                target="_blank"
+                class="tiktok-btn">
+
+                Ir a TikTok
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- POPUP YOUTUBE -->
+<div class="popup youtube-popup" id="youtube-popup">
+
+    <div class="popup-header">
+
+        <div class="line"></div>
+
+        <div class="popup-title">
+
+            <img
+                src="Assets/Icons/YouTubeIcon.png"
+                alt="YouTube">
+
+            <h2>YouTube</h2>
+
+        </div>
+
+        <div class="line"></div>
+
+        <button onclick="closePopup()">
+            ✕
+        </button>
+
+    </div>
+
+    <div class="accounts">
+
+        <div class="account-card principal youtube-card">
+
+            <img
+                src="Assets/Icons/PinguYouTubeIcon.jpg"
+                alt="YouTube Channel">
+
+            <h3>IPinguICE</h3>
+
+            <p>@IPinguICE</p>
+
+            <a
+                href="https://www.youtube.com/@IPinguICE"
+                target="_blank"
+                class="tiktok-btn youtube-btn">
+
+                Ir a YouTube
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- POPUP DISCORD -->
+<div class="popup discord-popup" id="discord-popup">
+
+    <div class="popup-header">
+
+        <div class="line"></div>
+
+        <div class="popup-title">
+
+            <img
+                src="Assets/Icons/DiscordIcon.png"
+                alt="Discord">
+
+            <h2>Discord</h2>
+
+        </div>
+
+        <div class="line"></div>
+
+        <button onclick="closePopup()">
+            ✕
+        </button>
+
+    </div>
+
+    <div class="accounts">
+
+        <div class="account-card principal discord-card">
+            <!--
+            <img
+                src="Assets/Icons/PinguDiscordIcon.jpg"
+                alt="Discord Profile">
+
+             <p>@usuario</p>
+
+            <a
+                href="#"
+                class="tiktok-btn discord-btn">
+
+                Próximamente
+
+            </a>
+            -->
+
+            <h3>Todavía no tengo un discord (próximamente disponible)</h3>
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- CURSOR -->
+    <div class="cursor-glow"></div>
+    
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

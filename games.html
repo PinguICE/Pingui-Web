@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TITULO -->
+    <title>Mis Juegos | Pingui</title>
+
+    <!-- ICONO -->
+    <link
+        rel="icon"
+        type="image/png"
+        href="Assets/Images/PortraitImage.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="games.css">
+
+    <!-- FUENTE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- BLOBS -->
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <!-- LOGO -->
+        <div class="logo">
+
+            <img
+                src="Assets/Images/PortraitImage.png"
+                alt="Pingui Logo">
+
+            <span>Pingui Web</span>
+
+        </div>
+
+        <!-- NAV BUTTONS -->
+        <div class="nav-buttons">
+
+            <a href="index.html" class="nav-btn">
+                Inicio
+            </a>
+
+            <a href="games.html" class="nav-btn active">
+                Juegos
+            </a>
+
+            <a href="interfaz.html" class="nav-btn">
+                Interfaz
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <!-- LEFT -->
+        <div class="hero-left">
+
+            <h1>
+                Juegos
+            </h1>
+
+            <p>
+
+                Soy Pingui un desarrollador con experiencia creando
+                y desarrollando juegos en Roblox Studio.
+
+                <br><br>
+
+                Actualmente mis principales habilidades son el desarrollo de
+                <b>interfaces modernas y scripting en Lua.</b>
+
+                <br><br>
+
+                También me gustaría aprender Blender,
+                animación y composición musical.
+
+            </p>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="hero-right">
+
+            <!-- GAME CARD -->
+            <div class="mini-game-card">
+
+                <!-- IMAGE -->
+                <img
+                    src="Assets/Images/RescataUnMeowlImage.png"
+                    alt="Rescata Un Meowl">
+
+                <!-- DEVICES -->
+                <div class="devices">
+
+                    <i class="fa-solid fa-desktop"></i>
+
+                    <i class="fa-solid fa-mobile-screen"></i>
+
+                    <i class="fa-solid fa-tablet-screen-button"></i>
+
+                    <i class="fa-solid fa-gamepad"></i>
+
+                </div>
+
+                <!-- CONTENT -->
+                <div class="mini-content">
+
+                    <h3>
+                        Rescata Un Meowl
+                    </h3>
+
+                    <p>
+
+                        Rescata Meowls de los tsunamis,
+                        mejóralos y pelea usando
+                        tus Meowls más fuertes.
+
+                    </p>
+
+                    <a
+                        href="https://www.roblox.com/games/133586760352828/Rescata-un-Meowl"
+                        target="_blank"
+                        class="play-btn">
+
+                        ¡Jugar!
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section">
+
+        <div class="contact-card">
+
+            <span class="contact-tag">
+                OPEN FOR WORK
+            </span>
+
+            <h2>
+                ¿Quieres que te cree un juego?
+            </h2>
+
+            <p>
+
+                Puedo ayudarte a crear interfaces modernas,
+                scripting en Lua, efectos visuales y sistemas.
+
+            </p>
+
+            <button
+                class="contact-btn"
+                onclick="openPopup('discord-popup')">
+
+                Contactarme
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- DISCORD POPUP -->
+    <div class="popup discord-popup" id="discord-popup">
+
+        <!-- HEADER -->
+        <div class="popup-header">
+
+            <h2>
+                Discord
+            </h2>
+
+            <button onclick="closePopup()">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- CONTENT -->
+        <div class="popup-content">
+
+            <!--  
+            <img
+                src="Assets/Icons/PinguDiscordIcon.jpg"
+                alt="Discord Profile"> 
+
+            <p>
+                Disponible para proyectos y comisiones en Discord.
+            </p>
+
+            <a
+                href="#"
+                target="_blank"
+                class="discord-join-btn">
+
+                Contactarme en Discord
+
+            </a>
+
+                -->
+           
+
+            <h3>
+                Todavía no tengo un discord (próximamente disponible)
+            </h3>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        @ipinguice ©
+
+    </footer>
+
+    <!-- CURSOR -->
+    <div class="cursor-glow"></div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,595 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#eef1e9;
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:'Poppins', sans-serif;
+    padding:35px;
+    position:relative;
+    animation:fadeIn 1s ease;
+}
+
+/* EFECTOS */
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(8px);
+    opacity:0;
+    pointer-events:none;
+    transition:0.3s;
+    z-index:90;
+}
+
+.overlay.active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.blob{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(70px);
+    z-index:-1;
+}
+
+.blob1{
+    width:300px;
+    height:300px;
+    background:#dff7cf;
+    top:120px;
+    left:-100px;
+}
+
+.blob2{
+    width:400px;
+    height:400px;
+    background:#dce9ff;
+    right:-120px;
+    bottom:50px;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(20px);
+    border-radius:35px;
+    padding:22px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 10px 30px rgba(247, 214, 214, 0.06);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+    border-radius:14px;
+}
+
+.logo span{
+    font-size:48px;
+    font-weight:700;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:18px;
+}
+
+.nav-btn{
+    width:140px;
+    height:80px;
+    border:none;
+    border-radius:25px;
+    background:rgba(255,255,255,0.8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:black;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.nav-btn span{
+    font-size:20px;
+    font-weight:600;
+}
+
+.nav-btn:hover{
+    transform:translateY(-5px);
+}
+
+.active{
+    background:#eef8e7;
+}
+
+/* TITULO */
+
+.titulo{
+    text-align:center;
+    margin-top:50px;
+    font-size:72px;
+    font-weight:700;
+}
+
+/* MAIN */
+
+main{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+/* CARDS */
+
+.card{
+    width:470px;
+    height:95px;
+    border:none;
+    border-radius:30px;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(20px);
+    display:flex;
+    align-items:center;
+    padding:0 25px;
+    text-decoration:none;
+    color:black;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card:hover{
+    transform:translateX(10px) scale(1.02);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.08),
+    0 0 20px rgba(170,255,185,0.25);
+}
+
+.card span{
+    font-size:34px;
+    font-weight:600;
+}
+
+.arrow{
+    margin-left:auto;
+    font-size:38px;
+    opacity:0.5;
+}
+
+/* ICONOS */
+
+.icon{
+    width:68px;
+    height:68px;
+    border-radius:22px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-right:25px;
+}
+
+.icon img{
+    width:38px;
+    height:38px;
+    object-fit:contain;
+}
+
+.tiktok{
+    background:#e7fff1;
+}
+
+.youtube{
+    background:#fff1f1;
+}
+
+.discord{
+    background:#eef0ff;
+}
+
+.roblox{
+    background:#f1f1f1;
+}
+
+.game{
+    background:#edf9e7;
+}
+
+/* IMAGEN */
+
+.main-image img{
+    width:650px;
+    border-radius:35px;
+    object-fit:cover;
+    animation:floating 5s ease-in-out infinite;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.main-image img:hover{
+    transform:scale(1.02);
+}
+
+/* FOOTER */
+
+footer{
+    width:380px;
+    margin:60px auto 0;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(20px);
+    padding:20px;
+    border-radius:30px;
+    text-align:center;
+    font-size:28px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* POPUP */
+
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%) scale(0.8);
+    width:1350px;
+    max-width:95%;
+    background:#fff;
+    border-radius:45px;
+    padding:45px;
+    z-index:100;
+    opacity:0;
+    pointer-events:none;
+    transition:0.35s ease;
+
+    box-shadow:
+    0 30px 80px rgba(0,0,0,0.12);
+}
+
+.popup.active{
+    opacity:1;
+    pointer-events:auto;
+    transform:translate(-50%, -50%) scale(1);
+}
+
+/* HEADER */
+
+.popup-header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    position:relative;
+    margin-bottom:45px;
+}
+
+.popup-header button{
+    position:absolute;
+    right:0;
+    top:0;
+
+    width:65px;
+    height:65px;
+
+    border:none;
+    border-radius:22px;
+
+    background:#f4f4f4;
+
+    font-size:28px;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.popup-header button:hover{
+    transform:scale(1.08);
+    background:#ffeaea;
+}
+
+.line{
+    flex:1;
+    max-width:260px;
+    height:8px;
+    border-radius:999px;
+    background:#f0f0f0;
+}
+
+.popup-title{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.popup-title img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.popup-title h2{
+    font-size:72px;
+    font-weight:700;
+    color:#111;
+}
+
+/* ACCOUNTS */
+
+.accounts{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.account-card{
+    width:330px;
+    background:#f8f8f8;
+    border-radius:40px;
+    padding:38px 30px;
+    text-align:center;
+    transition:0.35s;
+    overflow:hidden;
+}
+
+.account-card:hover{
+    transform:translateY(-10px) scale(1.02);
+
+    box-shadow:
+    0 25px 50px rgba(0,0,0,0.08);
+}
+
+.principal{
+    background:#eef8e7;
+    border:3px solid #d9ebca;
+}
+
+.account-card img{
+    width:140px;
+    height:140px;
+    border-radius:35px;
+    object-fit:cover;
+    margin-bottom:25px;
+    transition:0.35s;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.12);
+}
+
+.account-card:hover img{
+    transform:scale(1.05);
+}
+
+.account-card h3{
+    font-size:34px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:10px;
+}
+
+.account-card p{
+    font-size:22px;
+    color:#777;
+    margin-bottom:30px;
+}
+
+/* BOTONES */
+
+.tiktok-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px 34px;
+    border-radius:22px;
+    background:#111;
+    color:white;
+    text-decoration:none;
+    font-size:21px;
+    font-weight:600;
+    transition:0.3s;
+
+    box-shadow:
+    -4px 4px 0px #25F4EE,
+    4px -4px 0px #FE2C55;
+}
+
+.tiktok-btn:hover{
+    transform:scale(1.06);
+}
+
+.youtube-btn{
+    background:#ff0000 !important;
+
+    box-shadow:
+    0 0 20px rgba(255,0,0,0.35);
+}
+
+.youtube-btn:hover{
+    background:#e00000 !important;
+}
+
+.discord-btn{
+    background:#5865F2 !important;
+
+    box-shadow:
+    0 0 20px rgba(88,101,242,0.35);
+}
+
+.discord-btn:hover{
+    background:#4752d8 !important;
+}
+
+/* ESTILOS EXTRA */
+
+.youtube-card{
+    background:#fff4f4;
+    border:3px solid #ffd6d6;
+}
+
+.discord-card{
+    background:#f3f5ff;
+    border:3px solid #d7dcff;
+}
+
+.youtube-popup{
+    box-shadow:
+    0 0 120px rgba(255,0,0,0.12);
+}
+
+.discord-popup{
+    box-shadow:
+    0 0 120px rgba(88,101,242,0.18);
+}
+
+/* CURSOR */
+
+.cursor-glow{
+    width:300px;
+    height:300px;
+    background:rgba(170,255,185,0.25);
+    position:fixed;
+    border-radius:50%;
+    filter:blur(90px);
+    pointer-events:none;
+    z-index:-1;
+    transform:translate(-50%, -50%);
+}
+
+/* ANIMACIONES */
+
+@keyframes floating{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0px);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+    main{
+        flex-direction:column;
+    }
+
+    .main-image img{
+        width:90%;
+    }
+}
+
+@media(max-width:1100px){
+
+    .popup{
+        padding:30px;
+    }
+
+    .popup-title h2{
+        font-size:50px;
+    }
+
+    .line{
+        display:none;
+    }
+}
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .logo span{
+        font-size:34px;
+    }
+
+    .titulo{
+        font-size:50px;
+    }
+
+    .card{
+        width:90vw;
+    }
+
+    .card span{
+        font-size:24px;
+    }
+
+    .main-image img{
+        width:90vw;
+    }
+}
+
+@media(max-width:700px){
+
+    .popup-title h2{
+        font-size:38px;
+    }
+
+    .popup-title img{
+        width:50px;
+        height:50px;
+    }
+
+    .account-card{
+        width:100%;
+    }
+
+    .account-card h3{
+        font-size:28px;
+    }
+
+    .account-card p{
+        font-size:18px;
+    }
+}
+
