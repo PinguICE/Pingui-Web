@@ -776,3 +776,24 @@ footer{
         font-size:22px;
     }
 }
+
+.discord-card-new{
+    position:relative;
+}
+
+.new-badge{
+    position:absolute;
+    top:-10px;
+    right:15px;
+
+    background:#ff3b3b;
+    color:white;
+
+    font-size:12px;
+    font-weight:700;
+
+    padding:5px 10px;
+    border-radius:999px;
+
+    box-shadow:0 5px 15px rgba(255,59,59,.35);
+}
